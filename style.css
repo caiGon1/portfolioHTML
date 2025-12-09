@@ -1,92 +1,128 @@
-.sobre{
+a {
+    text-decoration: none;
+}
+
+.sobre {
     padding-left: 660px;
     margin: 100px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 600;
+    font-style: normal;
 }
-.nome{
+
+.nome {
     display: flex;
     justify-self: center;
     font-size: 600%;
+
 }
-.txt_ola_mundo{
+
+.txt_ola_mundo {
     display: flex;
     font-size: 300%;
-    color: chartreuse;
+    color: rgb(0, 0, 0);
     justify-self: center;
 
     width: fit-content;
-    font-family: monospace; /* Deixa estilo terminal */
-    white-space: nowrap;    /* Mantém tudo em 1 linha */
-    overflow: hidden;       /* Esconde o texto enquanto "digita" */
-    border-right: 3px solid black; /* Cursor */
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 3px solid black;
     font-size: 2.5rem;
-    animation: typing 2.5s steps(20) forwards,
-               blink 0.7s infinite;
+    animation: typing 2.5s steps(20) forwards, blink 0.7s infinite;
 }
-.caixa_txt{
+
+.caixa_txt {
     justify-self: center;
-    width: 500px;
+    width: 600px;
     font-size: 240%
 }
-.menu{
+
+.menu {
     font-size: 200%;
     display: flex;
     justify-self: center;
-    flex-wrap: nowrap;
     margin-bottom: 100px;
-}
-#competencias{
-    margin: 100px;
-}
-.competencias_txt{
-    display: flex;
-    justify-self: center;
-    font-family: 'Times New Roman', Times, serif;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 600;
+    font-style: normal;
     
 }
+
+
+#competencias {
+    margin: 100px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.competencias_txt {
+    display: flex;
+    justify-self: center;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+
+}
+
 .carousel-container {
     display: flex;
     justify-self: center;
-    width: 600px; 
+    width: 600px;
     overflow: hidden;
-    border: 0.1px solid rgb(0, 0, 0);
+    border: 5px solid rgb(0, 0, 0);
     border-radius: 35px;
 }
+
 .carousel-track {
     display: grid;
-    grid-auto-flow: column; 
+    grid-auto-flow: column;
     grid-auto-columns: 100px;
-    justify-items: stretch; 
-    animation: slide 25s linear infinite; 
+    justify-items: stretch;
+    animation: slide 25s linear infinite;
     gap: 25px;
 }
 
 
 .carousel-track img {
-    width: 100px; 
+    width: 100px;
     height: 100px;
-    border-radius: 10px; 
-    object-fit: cover; 
+    border-radius: 10px;
+    object-fit: cover;
 }
-.projetos{
+
+#projetos {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    margin: 100px;
+}
+
+.projetos {
     display: flex;
     justify-self: center;
     font-size: xx-large;
 }
-.contato{
+
+.contato {
     display: flex;
     justify-self: center;
     font-size: xx-large;
 }
-.projetos_desc{
+
+.projetos_desc {
     display: flex;
     justify-self: center;
     width: 1200px;
     font-size: 200%;
     gap: 100px
-
 }
-.contato_carrossel{
+
+.contato_carrossel {
     margin: 100px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 600;
+    font-style: normal;
 }
 
 
@@ -101,6 +137,7 @@
     from {
         width: 0;
     }
+
     to {
         width: 19.8%;
     }
@@ -108,7 +145,15 @@
 
 /* Cursor piscando */
 @keyframes blink {
-    0% { border-right-color: black; }
-    50% { border-right-color: transparent; }
-    100% { border-right-color: black; }
+    0% {
+        border-right-color: black;
+    }
+
+    50% {
+        border-right-color: transparent;
+    }
+
+    100% {
+        border-right-color: black;
+    }
 }
