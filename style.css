@@ -1,0 +1,114 @@
+.sobre{
+    padding-left: 660px;
+    margin: 100px;
+}
+.nome{
+    display: flex;
+    justify-self: center;
+    font-size: 600%;
+}
+.txt_ola_mundo{
+    display: flex;
+    font-size: 300%;
+    color: chartreuse;
+    justify-self: center;
+
+    width: fit-content;
+    font-family: monospace; /* Deixa estilo terminal */
+    white-space: nowrap;    /* Mantém tudo em 1 linha */
+    overflow: hidden;       /* Esconde o texto enquanto "digita" */
+    border-right: 3px solid black; /* Cursor */
+    font-size: 2.5rem;
+    animation: typing 2.5s steps(20) forwards,
+               blink 0.7s infinite;
+}
+.caixa_txt{
+    justify-self: center;
+    width: 500px;
+    font-size: 240%
+}
+.menu{
+    font-size: 200%;
+    display: flex;
+    justify-self: center;
+    flex-wrap: nowrap;
+    margin-bottom: 100px;
+}
+#competencias{
+    margin: 100px;
+}
+.competencias_txt{
+    display: flex;
+    justify-self: center;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+.carousel-container {
+    display: flex;
+    justify-self: center;
+    width: 600px; 
+    overflow: hidden;
+    border: 0.1px solid rgb(0, 0, 0);
+    border-radius: 35px;
+}
+.carousel-track {
+    display: grid;
+    grid-auto-flow: column; 
+    grid-auto-columns: 100px;
+    justify-items: stretch; 
+    animation: slide 25s linear infinite; 
+    gap: 25px;
+}
+
+
+.carousel-track img {
+    width: 100px; 
+    height: 100px;
+    border-radius: 10px; 
+    object-fit: cover; 
+}
+.projetos{
+    display: flex;
+    justify-self: center;
+    font-size: xx-large;
+}
+.contato{
+    display: flex;
+    justify-self: center;
+    font-size: xx-large;
+}
+.projetos_desc{
+    display: flex;
+    justify-self: center;
+    width: 1200px;
+    font-size: 200%;
+    gap: 100px
+
+}
+.contato_carrossel{
+    margin: 100px;
+}
+
+
+@keyframes slide {
+
+    to {
+        translate: calc(-4*100px);
+    }
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 19.8%;
+    }
+}
+
+/* Cursor piscando */
+@keyframes blink {
+    0% { border-right-color: black; }
+    50% { border-right-color: transparent; }
+    100% { border-right-color: black; }
+}
