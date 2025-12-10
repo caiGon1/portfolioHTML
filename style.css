@@ -26,7 +26,7 @@ a {
     width: fit-content;
     white-space: nowrap;
     overflow: hidden;
-    border-right: 3px solid black;
+    border-right: 2px solid black;
     font-size: 2.5rem;
     animation: typing 2.5s steps(20) forwards, blink 0.7s infinite;
 }
@@ -37,15 +37,17 @@ a {
     font-size: 240%
 }
 
+itens_menu{
+    gap:30%;
+}
+
 .menu {
     font-size: 200%;
-    display: flex;
     justify-self: center;
     margin-bottom: 100px;
     font-family: "Space Grotesk", sans-serif;
     font-weight: 600;
     font-style: normal;
-    
 }
 
 
@@ -96,6 +98,9 @@ a {
     font-weight: 600;
     font-style: normal;
     margin: 100px;
+    animation: appear1 linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
 }
 
 .projetos {
@@ -123,6 +128,22 @@ a {
     font-family: "Space Grotesk", sans-serif;
     font-weight: 600;
     font-style: normal;
+    justify-self: center;
+}
+
+.cont1{
+    
+    width: 55px; 
+    height: 55px;
+}
+
+.cont2{
+    width: 55px;
+    height: 55px;
+}
+.cont3{
+    width: 55px;
+    height: 55px;
 }
 
 
@@ -157,3 +178,36 @@ a {
         border-right-color: black;
     }
 }
+
+@keyframes appear1 {
+    from{
+        opacity: 0;
+        scale: 0.5;
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+    }
+}
+@keyframes appear2 {
+    from{
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    to{
+        opacity: 1;
+        transform: rotateX(0px);
+    }
+}
+
+@keyframes appear3 {
+    from{
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+    to{
+        opacity: 1;
+        transform: rotateY(0px);
+    }
+}
+
