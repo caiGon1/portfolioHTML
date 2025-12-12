@@ -5,33 +5,55 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Website Curriculo">
-    <title>Curriculo</title>
+    <title>Curriculo (W.I.P)</title>
     <link rel="stylesheet" href="style.css">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&display=swap');
     </style>
+    <script>
+    const botaoTopo = document.getElementById("voltar-topo");
+
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 200) {
+            botaoTopo.style.display = "flex";
+        } else {
+            botaoTopo.style.display = "none";
+        }
+    });
+
+    botaoTopo.addEventListener("click", () => {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+</script>
 </head>
 
 <body>
-    <script src="script.js"></script>
+    
+
 
     <header class="head">
-        <div class="menu">
-            <div class="itens_menu">
-                <a href="#nome">Sobre mim</a>
-                <a href="#competencias">Competências</a>
-                <a href="#projetos">Projetos</a>
-                <a href="#contatos">Contato</a>
-            </div>
+        <menu class="menu">
+            <ul class="itens_menu">
+                <li><a href="#nome">Sobre mim</a></li>
+                <li><a href="#competencias">Competências</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contatos">Contato</a></li>
+            </menu>
         </div>
     </header>
     <div class="sobre" id="nome">
         <h1 class="nome" id="nome">Caio Gonçalves</h1>
         <p class="txt_ola_mundo">Olá mundo</p>
         <div class="caixa_txt">
-            <p class="txt_sobre">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur possimus, unde,
-                consequatur qui dicta, ratione perspiciatis amet at soluta iure harum nulla nihil? Illo nobis
-                repudiandae ipsam. Quae, voluptatum illum?</p>
+            <p class="txt_sobre">Sou estudante de Ciências da Computação, apaixonado por tecnologia e pela construção de soluções que realmente façam a diferença. Tenho experiência prática com linguagens como Java, Python e JavaScript, além de conhecimentos sólidos em bancos de dados SQL, lógica de programação e desenvolvimento de sistemas distribuídos utilizando Spring Boot e Node.js.
+<br></br>
+Também possuo base em segurança da informação e redes de computadores, o que me ajuda a entender melhor a infraestrutura por trás das aplicações e a desenvolver sistemas mais seguros, estáveis e escaláveis. Estou sempre em busca de novos desafios que me permitam aprender, evoluir e aplicar meus conhecimentos na prática.</p>
+        </div>
+        <div>
+            <p></p>
         </div>
     </div>
     <div id="competencias">
@@ -79,9 +101,15 @@
     <div id="contatos" class="contato_carrossel">
         <h4 class="contato">Contato</h4>
         <div class="contado_img">
-            <img class="cont1" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/2048px-Octicons-mark-github.svg.png" alt="">
-            <img class="cont2" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" alt="">
-            <img class="cont3" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="">
+            <a href="https://github.com/caiGon1" target="_blank" title="GitHub">
+            <img class="cont1" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/2048px-Octicons-mark-github.svg.png" alt="GitHub">
+            </a>
+            <a href="https://www.linkedin.com/in/caio-gon%C3%A7alves-ananias-da-silva-446b261b8?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3By6YN9f5KRYKfv9CTTvANYg%3D%3D" target="_blank" title="LinkedIn">
+            <img class="cont2" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" alt="LinkedIn">
+            </a>
+            <a href="https://www.instagram.com/caiogoncalves598" target="_blank" title="Instagram">
+            <img class="cont3" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+            </a>
         </div>
     </div>
 

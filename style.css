@@ -1,5 +1,53 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+.menu-barras li a:hover {
+    background: #444;           /* muda a cor ao passar o mouse */
+    transform: translateY(-3px); /* sobe um pouquinho (opcional) */
+}
+
 a {
     text-decoration: none;
+    color: black;
+}
+ul {
+    list-style: none;
+    padding: 0;   /* opcional: remove o recuo padrão */
+    margin: 0;    /* opcional */
+}
+.head{
+    background-color: black;
+}
+.itens_menu{
+    display: flex;
+    gap: 55px; /* ajuste como quiser */
+    justify-content: center; /* opcional */
+    align-items: center; /* opcional */ 
+}
+
+.menu{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.menu li a {
+    display: block;
+    padding: 10px 20px;
+    background: #000;           /* barra preta */
+    color: white;               /* texto branco */
+    text-decoration: none;
+    border-radius: 2px;         /* opcional */
+    transition: 0.5s ease;      /* animação suave */
+}
+
+.menu li a:hover {
+    background: #444;
 }
 
 .sobre {
@@ -37,9 +85,7 @@ a {
     font-size: 240%
 }
 
-itens_menu{
-    gap:30%;
-}
+
 
 .menu {
     font-size: 200%;
@@ -122,6 +168,12 @@ itens_menu{
     font-size: 200%;
     gap: 100px
 }
+.contado_img {
+    display: flex;
+    gap: 40px; /* ajuste como quiser */
+    justify-content: center; /* opcional */
+    align-items: center; /* opcional */
+}
 
 .contato_carrossel {
     margin: 100px;
@@ -131,21 +183,10 @@ itens_menu{
     justify-self: center;
 }
 
-.cont1{
-    
-    width: 55px; 
+.contato_carrossel img{
     height: 55px;
-}
-
-.cont2{
     width: 55px;
-    height: 55px;
 }
-.cont3{
-    width: 55px;
-    height: 55px;
-}
-
 
 @keyframes slide {
 
