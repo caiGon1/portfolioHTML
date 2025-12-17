@@ -57,7 +57,7 @@ ul {
     max-width: 1200px;
     font-family: "Space Grotesk", sans-serif;
     font-weight: 600;
-    
+
 }
 
 /*
@@ -72,7 +72,7 @@ font-family: "Space Grotesk", sans-serif;
     font-size: 600%;
 }
 
-.perfil{
+.perfil {
     width: 420px;
     height: 420px;
     object-fit: cover;
@@ -96,10 +96,11 @@ font-family: "Space Grotesk", sans-serif;
 
 .caixa_txt {
     display: flex;
-    align-items: center;   /* alinha verticalmente */
-    gap: 100px;             /* espaço entre foto e texto */
+    align-items: center;
+    /* alinha verticalmente */
+    gap: 100px;
+    /* espaço entre foto e texto */
     font-size: 1.4rem
-
 }
 
 
@@ -156,34 +157,53 @@ font-family: "Space Grotesk", sans-serif;
     object-fit: cover;
 }
 
-#projetos {
+.projetos_lista {
+    display: flex;
+    justify-self: center;
+    gap: 200px;
+    margin-top: 60px;
     font-family: "Space Grotesk", sans-serif;
     font-weight: 600;
     font-style: normal;
-    margin: 100px;
+    
+}
+#projetos{
     animation: appear1 linear;
     animation-timeline: view();
     animation-range: entry 0% cover 40%;
 }
-
-.projetos {
+.projeto {
     display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    
+}
+    .projeto img {
+    width: 100%;
+    max-width: 340px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid black;
+}
+.descricao {
+    font-size: 200%;
+    max-width: 340px;
+}
+.projetos_txt{
     justify-self: center;
-    font-size: xx-large;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: xx-large ;
 }
 
 .contato {
     display: flex;
     justify-self: center;
     font-size: xx-large;
-}
-
-.projetos_desc {
-    display: flex;
-    justify-self: center;
-    width: 1200px;
-    font-size: 200%;
-    gap: 100px
 }
 
 .contado_img {
@@ -205,8 +225,6 @@ font-family: "Space Grotesk", sans-serif;
     height: 55px;
     width: 55px;
 }
-
-
 
 /*Animações*/
 @keyframes slide {
