@@ -3,32 +3,34 @@ body {
     padding: 0;
 }
 
-
 .menu-barras li a:hover {
-    background: #444;           /* muda a cor ao passar o mouse */
-    transform: translateY(-3px); /* sobe um pouquinho (opcional) */
+    background: #444;
+    transform: translateY(-3px);
 }
 
 a {
     text-decoration: none;
     color: black;
 }
+
 ul {
     list-style: none;
-    padding: 0;   /* opcional: remove o recuo padrão */
-    margin: 0;    /* opcional */
-}
-.head{
-    background-color: black;
-}
-.itens_menu{
-    display: flex;
-    gap: 55px; /* ajuste como quiser */
-    justify-content: center; /* opcional */
-    align-items: center; /* opcional */ 
+    padding: 0;
+    margin: 0;
 }
 
-.menu{
+.head {
+    background-color: black;
+}
+
+.itens_menu {
+    display: flex;
+    gap: 55px;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu {
     list-style: none;
     padding: 0;
     margin: 0;
@@ -39,11 +41,11 @@ ul {
 .menu li a {
     display: block;
     padding: 10px 20px;
-    background: #000;           /* barra preta */
-    color: white;               /* texto branco */
+    background: #000;
+    color: white;
     text-decoration: none;
-    border-radius: 2px;         /* opcional */
-    transition: 0.5s ease;      /* animação suave */
+    border-radius: 2px;
+    transition: 0.5s ease;
 }
 
 .menu li a:hover {
@@ -51,18 +53,31 @@ ul {
 }
 
 .sobre {
-    padding-left: 660px;
-    margin: 100px;
+    margin: 100px auto;
+    max-width: 1200px;
     font-family: "Space Grotesk", sans-serif;
     font-weight: 600;
-    font-style: normal;
+    
 }
+
+/*
+font-family: "Space Grotesk", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+*/
 
 .nome {
     display: flex;
     justify-self: center;
     font-size: 600%;
+}
 
+.perfil{
+    width: 420px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 100%;
+    border-style: solid;
 }
 
 .txt_ola_mundo {
@@ -80,9 +95,11 @@ ul {
 }
 
 .caixa_txt {
-    justify-self: center;
-    width: 600px;
-    font-size: 240%
+    display: flex;
+    align-items: center;   /* alinha verticalmente */
+    gap: 100px;             /* espaço entre foto e texto */
+    font-size: 1.4rem
+
 }
 
 
@@ -168,11 +185,12 @@ ul {
     font-size: 200%;
     gap: 100px
 }
+
 .contado_img {
     display: flex;
-    gap: 40px; /* ajuste como quiser */
-    justify-content: center; /* opcional */
-    align-items: center; /* opcional */
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
 }
 
 .contato_carrossel {
@@ -183,11 +201,14 @@ ul {
     justify-self: center;
 }
 
-.contato_carrossel img{
+.contato_carrossel img {
     height: 55px;
     width: 55px;
 }
 
+
+
+/*Animações*/
 @keyframes slide {
 
     to {
@@ -201,11 +222,11 @@ ul {
     }
 
     to {
-        width: 19.8%;
+        width: 17.3%;
     }
 }
 
-/* Cursor piscando */
+
 @keyframes blink {
     0% {
         border-right-color: black;
@@ -221,34 +242,37 @@ ul {
 }
 
 @keyframes appear1 {
-    from{
+    from {
         opacity: 0;
         scale: 0.5;
     }
-    to{
+
+    to {
         opacity: 1;
         scale: 1;
     }
 }
+
 @keyframes appear2 {
-    from{
+    from {
         opacity: 0;
         transform: translateX(-100px);
     }
-    to{
+
+    to {
         opacity: 1;
         transform: rotateX(0px);
     }
 }
 
 @keyframes appear3 {
-    from{
+    from {
         opacity: 0;
         transform: translateY(-100px);
     }
-    to{
+
+    to {
         opacity: 1;
         transform: rotateY(0px);
     }
 }
-
